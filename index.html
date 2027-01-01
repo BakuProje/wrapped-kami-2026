@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>WhatsApp Wrapped 2026 · Faiz &amp; Cuaa</title>
+  <meta name="description" content="WhatsApp Wrapped 2026 milik Faiz dan Cuaa: rangkuman interaktif 190.925 pesan sepanjang 2026, lengkap dengan statistik harian, kata dan emoji favorit, 6 rekor balas chat, galeri foto dan video memori, serta peringkat siapa paling bucin." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="WhatsApp Wrapped 2026 · Faiz &amp; Cuaa" />
+  <meta property="og:description" content="Rangkuman interaktif 190.925 pesan Faiz dan Cuaa sepanjang 2026: kata dan emoji favorit, jam paling rame, rekor balas chat, dan galeri kenangan." />
+  <meta property="og:image" content="memories/mem-04.jpg" />
+  <meta property="og:image:alt" content="Foto kenangan Faiz dan Cuaa" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="WhatsApp Wrapped 2026 · Faiz &amp; Cuaa" />
+  <meta name="twitter:description" content="Rangkuman interaktif 190.925 pesan Faiz dan Cuaa sepanjang 2026, lengkap dengan galeri memori dan peringkat bucin." />
+  <meta name="twitter:image" content="memories/mem-04.jpg" />
+  <link rel="icon" type="image/jpeg" href="memories/mem-04.jpg" />
+  <link rel="apple-touch-icon" href="memories/mem-04.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=12" />
+</head>
+<body>
+  <!-- Layered Dynamic Wrapped Backdrop -->
+  <div class="backdrop-canvas" aria-hidden="true">
+    <div class="stage-spotlight" id="stageSpotlight"></div>
+    <svg class="kinetic-ribbons" id="kineticRibbons" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <path class="ribbon ribbon-lime" d="M-120,760 C240,560 440,860 820,620 C1140,420 1280,180 1560,120" />
+      <path class="ribbon ribbon-rose" d="M-160,220 C180,380 420,90 780,310 C1120,520 1260,790 1580,720" />
+      <circle class="ribbon-ring ring-lime" cx="1220" cy="180" r="240" />
+      <circle class="ribbon-ring ring-rose" cx="190" cy="740" r="290" />
+    </svg>
+    <div class="grain-overlay"></div>
+  </div>
+
+  <!-- Loading / Error Gate (R-27) -->
+  <div id="appStateOverlay" class="state-overlay" role="status" aria-live="polite">
+    <div class="bezel-shell state-card">
+      <div class="bezel-core state-core">
+        <div class="loader-ring" aria-hidden="true"></div>
+        <h2 class="state-title" id="stateTitle">Menyiapkan Wrapped 2026</h2>
+        <p class="state-desc" id="stateDesc">Memuat 190.925 catatan pesan sepanjang 2026...</p>
+        <button type="button" id="stateRetryBtn" class="pill-btn hidden">Muat Ulang Data</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="wrappedApp" class="wrapped-shell hidden" aria-label="WhatsApp Wrapped 2026">
+    <!-- Clean Header: Progress Bars + Music Pill Only -->
+    <header class="story-header">
+      <nav class="progress-track" id="progressTrack" aria-label="Progres slide cerita"></nav>
+      <div class="header-meta">
+        <button type="button" id="audioToggleBtn" class="icon-pill" aria-label="Putar atau matikan lagu latar" aria-pressed="false" title="Putar / Matikan Lagu">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 18V5l12-2v13"></path>
+            <circle cx="6" cy="18" r="3"></circle>
+            <circle cx="18" cy="16" r="3"></circle>
+          </svg>
+          <span id="audioLabel">Putar Lagu</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Slide Viewport (tap left = prev, tap right = next) -->
+    <section class="deck-viewport" id="deckViewport" aria-live="polite">
+      <!-- Slide 1: Cover -->
+      <article class="slide is-active" data-slide="0" aria-label="Pembuka WhatsApp Wrapped 2026">
+        <div class="cover-watermark" aria-hidden="true">2026</div>
+        <div class="slide-inner cover-layout">
+          <h1 class="hero-display">
+            <span class="hero-line">SATU TAHUN</span>
+            <span class="hero-line accent-lime">PENUH CERITA</span>
+            <span class="hero-line">TANPA HENTI.</span>
+          </h1>
+          <p class="hero-sub">
+            Rangkuman statistik obrolan antara <strong>Faiz</strong> dan <strong>Cuaa</strong> sepanjang 2026. Murni angka, kata, dan emoji.
+          </p>
+          <div class="cover-stats-strip">
+            <div class="mini-stat">
+              <span class="mini-val" data-countup="190925">190.925</span>
+              <span class="mini-lbl">Total Pesan</span>
+            </div>
+            <div class="mini-stat">
+              <span class="mini-val" data-countup="329">329</span>
+              <span class="mini-lbl">Hari Aktif</span>
+            </div>
+            <div class="mini-stat">
+              <span class="mini-val nowrap-hearts">120 Hari</span>
+              <span class="mini-lbl">Streak Terpanjang</span>
+            </div>
+          </div>
+          <div class="cover-cta-row">
+            <button type="button" class="pill-btn primary-cta" id="startWrappedBtn">
+              <span>Mulai Putar 2026</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Slide 2: Total Pesan Setahun -->
+      <article class="slide" data-slide="1" aria-label="Total Pesan Setahun">
+        <div class="slide-inner">
+          <div class="slide-head-row">
+            <div>
+              <h2 class="slide-title">Siapa Paling Banyak Ngirim Pesan?</h2>
+            </div>
+            <div class="segmented-control" role="tablist" aria-label="Mode tampilan volume pesan">
+              <button type="button" class="seg-btn is-active" role="tab" aria-selected="true" data-vol-tab="messages">Total Pesan</button>
+              <button type="button" class="seg-btn" role="tab" aria-selected="false" data-vol-tab="chars">Karakter</button>
+              <button type="button" class="seg-btn" role="tab" aria-selected="false" data-vol-tab="monthly">Tren Bulanan</button>
+            </div>
+          </div>
+
+          <div id="volPanelMessages" class="vol-panel">
+            <div class="bezel-shell">
+              <div class="bezel-core duel-core">
+                <div class="giant-metric-row">
+                  <span class="giant-num accent-lime" id="volHeroNum">190.925</span>
+                  <span class="giant-unit" id="volHeroUnit">pesan sepanjang 2026 (rata-rata 580 pesan/hari aktif)</span>
+                </div>
+                <div class="duel-bar-wrap" aria-label="Perbandingan proporsi pesan">
+                  <div class="duel-bar-k" id="volBarK" style="width: 58.4%">
+                    <span>Faiz · 58,4%</span>
+                  </div>
+                  <div class="duel-bar-p" id="volBarP" style="width: 41.6%">
+                    <span>41,6%</span>
+                  </div>
+                </div>
+                <div class="duel-cards-grid">
+                  <div class="person-block person-k">
+                    <div class="person-tag">JUARA VOLUME</div>
+                    <div class="person-name">Faiz</div>
+                    <div class="person-big" id="volKBig">111.488</div>
+                    <div class="person-sub" id="volKSub">pesan · 13.376 media · 3.108.341 karakter</div>
+                  </div>
+                  <div class="person-block person-p">
+                    <div class="person-tag">PARTNER</div>
+                    <div class="person-name">Cuaa</div>
+                    <div class="person-big" id="volPBig">79.437</div>
+                    <div class="person-sub" id="volPSub">pesan · 7.889 media · 1.611.797 karakter</div>
+                  </div>
+                </div>
+                <div class="footnote-strip">
+                  <span>Hari tersibuk: <strong>21 September 2026</strong> (<strong>1.655 pesan</strong> dalam 24 jam).</span>
+                  <span>Streak terpanjang: <strong>120 hari</strong> (16 Mei - 12 Sep 2026).</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="volPanelMonthly" class="vol-panel hidden">
+            <div class="bezel-shell">
+              <div class="bezel-core monthly-core">
+                <div class="monthly-header">
+                  <div>
+                    <h3 class="panel-subtitle">Puncak Aktivitas: November 2026 (23.522 pesan)</h3>
+                    <p class="panel-caption" id="monthReadout">Ketuk salah satu bulan untuk melihat rincian.</p>
+                  </div>
+                  <div class="legend-row">
+                    <span class="leg-item"><i class="dot-k"></i> Faiz</span>
+                    <span class="leg-item"><i class="dot-p"></i> Cuaa</span>
+                  </div>
+                </div>
+                <div class="monthly-bars" id="monthlyChart"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Slide 3: Chat Duluan Setiap Hari -->
+      <article class="slide" data-slide="2" aria-label="Siapa Chat Duluan Setiap Hari">
+        <div class="slide-inner">
+          <div class="slide-head-row">
+            <div>
+              <h2 class="slide-title">Siapa yang Lebih Sering Chat Duluan?</h2>
+            </div>
+            <div class="segmented-control" role="tablist" aria-label="Pilih patokan pergantian hari">
+              <button type="button" class="seg-btn is-active" role="tab" aria-selected="true" data-first-tab="morning05">Mulai Pagi (05:00)</button>
+              <button type="button" class="seg-btn" role="tab" aria-selected="false" data-first-tab="calendar00">Kalender (00:00)</button>
+            </div>
+          </div>
+
+          <div class="split-asym-grid">
+            <div class="bezel-shell">
+              <div class="bezel-core first-hero-core">
+                <div class="first-badge" id="firstModeExplain">Patokan 05:00 pagi agar obrolan begadang dini hari tidak dianggap pembuka hari baru.</div>
+                <div class="first-duel-nums">
+                  <div class="first-side">
+                    <span class="first-who accent-lime">Faiz</span>
+                    <span class="first-days" id="firstKDays">243</span>
+                    <span class="first-unit">hari memulai duluan (<strong id="firstKPct">74,1%</strong>)</span>
+                  </div>
+                  <div class="first-vs" aria-hidden="true">VS</div>
+                  <div class="first-side">
+                    <span class="first-who accent-rose">Cuaa</span>
+                    <span class="first-days" id="firstPDays">85</span>
+                    <span class="first-unit">hari memulai duluan (<strong id="firstPPct">25,9%</strong>)</span>
+                  </div>
+                </div>
+                <div class="first-ratio-bar">
+                  <div class="ratio-fill-k" id="firstRatioK" style="width: 74.1%"></div>
+                  <div class="ratio-fill-p" id="firstRatioP" style="width: 25.9%"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bezel-shell">
+              <div class="bezel-core streak-side-core">
+                <div class="streak-kicker">REKOR KONSISTENSI</div>
+                <div class="streak-giant accent-lime" id="firstKStreak">22 Hari</div>
+                <p class="streak-desc">Berturut-turut Faiz selalu menjadi orang pertama yang menyapa di pagi hari.</p>
+                <div class="divider-hair"></div>
+                <div class="streak-compare">
+                  <span>Rekor Cuaa:</span>
+                  <strong class="accent-rose" id="firstPStreak">7 Hari</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Slide 4: Jam Paling Rame & Chat Paling Malam -->
+      <article class="slide" data-slide="3" aria-label="Jam Paling Rame dan Chat Paling Malam">
+        <div class="slide-inner">
+          <h2 class="slide-title">Jam Paling Rame &amp; Zona Begadang</h2>
+
+          <div class="clock-layout-grid">
+            <div class="bezel-shell">
+              <div class="bezel-core clock-core">
+                <div class="clock-top-info">
+                  <div>
+                    <span class="clock-kicker">JAM PALING RAME 2026</span>
+                    <div class="clock-peak-val accent-lime" id="hourFocusTitle">23:00 - 23:59 · 19.812 pesan</div>
+                  </div>
+                  <div class="clock-focus-split" id="hourFocusSplit">Faiz 11.608 · Cuaa 8.204</div>
+                </div>
+                <div class="hourly-bars" id="hourlyChart" role="group" aria-label="Grafik aktivitas 24 jam"></div>
+                <div class="clock-axis-hint">Ketuk tiap batang jam (00 sampai 23). Jam tersepi: 06:00 (915 pesan).</div>
+              </div>
+            </div>
+
+            <div class="bezel-shell">
+              <div class="bezel-core nocturnal-core">
+                <div class="nocturnal-badge">KLUB BEGADANG 00:00 - 03:59</div>
+                <div class="nocturnal-num">17.304</div>
+                <div class="nocturnal-sub">pesan terkirim lewat tengah malam hingga subuh dini hari</div>
+                <div class="nocturnal-breakdown">
+                  <div class="noc-row">
+                    <span>Faiz (00:00 - 03:59)</span>
+                    <strong class="accent-lime">9.707 pesan</strong>
+                  </div>
+                  <div class="noc-row">
+                    <span>Cuaa (00:00 - 03:59)</span>
+                    <strong class="accent-rose">7.597 pesan</strong>
+                  </div>
+                  <div class="noc-row">
+                    <span>Malam aktif lewat 01:00 dini hari</span>
+                    <strong>152 malam</strong>
+                  </div>
+                  <div class="noc-row">
+                    <span>Malam masih aktif jam 03:00 pagi</span>
+                    <strong>48 malam</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Slide 5: Kata Favorit Masing-Masing -->
+      <article class="slide" data-slide="4" aria-label="Kata Favorit Masing-Masing">
+        <div class="slide-inner">
+          <h2 class="slide-title">Kata Favorit Masing-Masing</h2>
+          <p class="slide-lead">Menampilkan ejaan panjang khas kalian yang paling sering dipakai sepanjang 2026.</p>
+
+          <div class="words-split-grid">
+            <div class="bezel-shell">
+              <div class="bezel-core words-core">
+                <div class="words-owner accent-lime">Faiz</div>
+                <ul class="word-rank-list" id="wordsListK"></ul>
+              </div>
+            </div>
+            <div class="bezel-shell">
+              <div class="bezel-core words-core">
+                <div class="words-owner accent-rose">Cuaa</div>
+                <ul class="word-rank-list" id="wordsListP"></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Slide 6: Emoji Favorit Masing-Masing -->
+      <article class="slide" data-slide="5" aria-label="Emoji Favorit Masing-Masing">
+        <div class="slide-inner">
+          <h2 class="slide-title">Emoji Favorit Masing-Masing</h2>
+          <p class="slide-lead">Total 11.325 emoji dikirim sepanjang 2026. Ketuk emoji mana saja untuk memicu reaksi langsung di layar.</p>
+
+          <div class="emoji-duel-grid">
+            <div class="bezel-shell">
+              <div class="bezel-core emoji-core">
+                <div class="emoji-owner-row">
+                  <span class="accent-lime">Faiz</span>
+                  <span class="mono-tag">5.738 total emoji</span>
+                </div>
+                <button type="button" class="hero-emoji-btn" data-burst-emoji="🤍" aria-label="Emoji nomor satu Faiz adalah hati putih sebanyak 2809 kali">
+                  <span class="giant-emoji">🤍</span>
+                  <span class="giant-emoji-count">2.809x</span>
+                </button>
+                <div class="emoji-chip-grid" id="emojiChipsK"></div>
+              </div>
+            </div>
+
+            <div class="bezel-shell">
+              <div class="bezel-core emoji-core">
+                <div class="emoji-owner-row">
+                  <span class="accent-rose">Cuaa</span>
+                  <span class="mono-tag">5.587 total emoji</span>
+                </div>
+                <button type="button" class="hero-emoji-btn" data-burst-emoji="🤍" aria-label="Emoji nomor satu Cuaa adalah hati putih sebanyak 1335 kali">
+                  <span class="giant-emoji">🤍</span>
+                  <span class="giant-emoji-count">1.335x</span>
+                </button>
+                <div class="emoji-chip-grid" id="emojiChipsP"></div>
+              </div>
+            </div>
+          </div>
+          <div id="emojiBurstLayer" class="emoji-burst-layer" aria-hidden="true"></div>
+        </div>
+      </article>
+
+      <!-- Slide 7: 6 Rekor Paling Lama Tidak Balas Chat -->
+      <article class="slide" data-slide="6" aria-label="6 Rekor Paling Lama Tidak Balas Chat">
+        <div class="slide-inner">
+          <div class="slide-head-row">
+            <div>
+              <h2 class="slide-title">6 Rekor Paling Lama Tidak Balas Chat</h2>
+            </div>
+            <div class="speed-summary-pill">
+              <span>Rata-rata balas: <strong class="accent-lime">2,1 mnt</strong> (Faiz) vs <strong class="accent-rose">4,6 mnt</strong> (Cuaa)</span>
+            </div>
+          </div>
+
+          <div class="bezel-shell">
+            <div class="bezel-core records-core">
+              <ol class="records-list" id="recordsList"></ol>
+              <div class="records-footer-note">
+                <span>Balas &lt;= 5 menit: <strong>95,4%</strong> (Faiz) vs <strong>92,5%</strong> (Cuaa)</span>
+                <span>Jeda &gt;= 1 jam: <strong>178 kali</strong> vs <strong>517 kali</strong></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Slide 8: Galeri Memori 2026 (Pure Pinterest Masonry) -->
+      <article class="slide" data-slide="7" aria-label="Galeri Memori 2026">
+        <div class="slide-inner">
+          <div class="slide-head-row">
+            <div>
+              <h2 class="slide-title">Memori Kita di 2026</h2>
+              <p class="slide-lead memory-lead">26 foto dan 17 video momen Faiz &amp; Cuaa. Ketuk untuk memperbesar.</p>
+            </div>
+          </div>
+
+          <div class="memory-grid" id="memoryGrid"></div>
+        </div>
+      </article>
+
+      <!-- Slide 9: Penutup Siapa Lebih Bucin -->
+      <article class="slide" data-slide="8" aria-label="Penutup Siapa Lebih Bucin">
+        <div class="slide-inner">
+          <div class="verdict-layout">
+            <div class="bezel-shell">
+              <div class="bezel-core verdict-hero-core">
+                <div class="podium-row">
+                  <div class="podium-first">
+                    <span class="verdict-kicker">PERINGKAT 1 · JUARA BUCIN 2026</span>
+                    <h2 class="verdict-winner accent-lime">Faiz</h2>
+                  </div>
+                  <div class="podium-second">
+                    <span class="verdict-kicker">PERINGKAT 2</span>
+                    <div class="verdict-runnerup accent-rose">Cuaa</div>
+                  </div>
+                </div>
+                <p class="verdict-summary">
+                  <strong>Faiz</strong> unggul telak pada volume pesan, inisiatif pagi, kata mesra, dan kecepatan balas, sementara <strong>Cuaa</strong> unggul di rasio ekspresi emoji (terutama <span data-inline-emoji="🫶🏻">🫶🏻</span> &amp; 😭) dan menempati peringkat 2.
+                </p>
+                <div class="verdict-actions">
+                  <button type="button" id="downloadCardBtn" class="pill-btn primary-cta">
+                    <span>Unduh Kartu PNG</span>
+                  </button>
+                  <button type="button" id="replayBtn" class="pill-btn secondary-cta">Putar Ulang dari Awal</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="verdict-split-cards">
+              <div class="bezel-shell bezel-faiz">
+                <div class="bezel-core proof-core">
+                  <h3 class="proof-title accent-lime">Keunggulan Faiz (#1)</h3>
+                  <ul class="proof-list">
+                    <li>
+                      <span class="proof-idx">01</span>
+                      <div>
+                        <strong>Volume Pesan &amp; Karakter Terbesar</strong>
+                        <span>111.488 pesan (58,4%), 3,10 juta karakter, dan 13.376 media sepanjang 2026.</span>
+                      </div>
+                    </li>
+                    <li>
+                      <span class="proof-idx">02</span>
+                      <div>
+                        <strong>Inisiatif Chat Duluan Pagi</strong>
+                        <span>243 hari menyapa duluan (74,1%) dengan rekor 22 hari berturut-turut.</span>
+                      </div>
+                    </li>
+                    <li>
+                      <span class="proof-idx">03</span>
+                      <div>
+                        <strong>4x Lebih Banyak Kata Mesra &amp; Hati Putih</strong>
+                        <span>84.735 kata mesra (sayaaaaaaangkuuuuuuu 48.125x, cintakuuuuu 15.090x) dan 2.809 emoji 🤍.</span>
+                      </div>
+                    </li>
+                    <li>
+                      <span class="proof-idx">04</span>
+                      <div>
+                        <strong>Paling Gercep &amp; Paling Betah Begadang</strong>
+                        <span>Rata-rata balas 2,1 menit (95,4% &lt;= 5 menit) dan 9.707 pesan jam 00:00 - 03:59.</span>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="bezel-shell bezel-cuaa">
+                <div class="bezel-core proof-core">
+                  <h3 class="proof-title accent-rose">Keunggulan Cuaa (#2)</h3>
+                  <ul class="proof-list">
+                    <li>
+                      <span class="proof-idx proof-idx-rose">01</span>
+                      <div>
+                        <strong>Rasio Emoji Per Pesan Lebih Tinggi</strong>
+                        <span>Mengirim 5.587 emoji (hampir setara Faiz meski total pesan 41,6%), unggul jauh di <span data-inline-emoji="🫶🏻">🫶🏻</span> (695x vs 274x) dan 😭 (832x).</span>
+                      </div>
+                    </li>
+                    <li>
+                      <span class="proof-idx proof-idx-rose">02</span>
+                      <div>
+                        <strong>Hangat &amp; Konsisten Menemani</strong>
+                        <span>79.437 pesan, 15.515x kata sayanggggggg, 7.597 pesan begadang, dan 92,5% balasan tetap &lt;= 5 menit.</span>
+                      </div>
+                    </li>
+                    <li>
+                      <span class="proof-idx proof-idx-rose">03</span>
+                      <div>
+                        <strong>Kenapa Peringkat 2?</strong>
+                        <span>Rata-rata balas 4,6 menit (vs 2,1 menit), memulai chat pagi 85 hari (vs 243 hari), 517 kali jeda &gt;= 1 jam, serta memegang 4 dari 6 rekor lama tidak balas.</span>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Minimal Lightbox Modal (Close X button only) -->
+  <div id="memoryLightbox" class="lightbox-backdrop hidden" role="dialog" aria-modal="true" aria-label="Pratinjau Memori">
+    <div class="lightbox-minimal">
+      <button type="button" id="lightboxCloseBtn" class="lightbox-x-btn" aria-label="Tutup pratinjau">✕</button>
+      <div class="lightbox-stage">
+        <img id="lightboxImg" src="" alt="Foto memori Faiz dan Cuaa" />
+        <video id="lightboxVideo" class="hidden" controls playsinline preload="metadata"></video>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js?v=12"></script>
+  <script src="app.js?v=12"></script>
+</body>
+</html>
