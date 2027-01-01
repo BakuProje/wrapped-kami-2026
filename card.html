@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Kartu QR · WhatsApp Wrapped 2026 (Faiz &amp; Cuaa)</title>
+  <meta name="description" content="Scan QR Code untuk membuka WhatsApp Wrapped 2026 milik Faiz dan Cuaa." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://wrappedkami.vercel.app/card.html" />
+  <meta property="og:title" content="Kartu QR · WhatsApp Wrapped 2026 (Faiz &amp; Cuaa)" />
+  <meta property="og:description" content="Scan untuk membuka rangkuman 190.925 pesan, kata &amp; emoji favorit, serta galeri memori Faiz dan Cuaa." />
+  <meta property="og:image" content="https://wrappedkami.vercel.app/memories/mem-04.jpg" />
+  <link rel="icon" type="image/jpeg" href="memories/mem-04.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink-primary: #ffffff;
+      --ink-muted: rgba(242, 242, 248, 0.8);
+      --accent-lime: #c8ff2e;
+      --rose-text: #ff9ec0;
+      --ease-spring: cubic-bezier(0.32, 0.72, 0, 1);
+    }
+    *, *::before, *::after {
+      box-sizing: border-box;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    *::-webkit-scrollbar {
+      display: none;
+      width: 0;
+      height: 0;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      background:
+        radial-gradient(circle at 18% 16%, rgba(200, 255, 46, 0.32), transparent 44%),
+        radial-gradient(circle at 86% 26%, rgba(255, 92, 147, 0.28), transparent 46%),
+        radial-gradient(circle at 24% 86%, rgba(255, 92, 147, 0.26), transparent 48%),
+        radial-gradient(circle at 78% 76%, rgba(200, 255, 46, 0.20), transparent 46%),
+        #09090d;
+      color: var(--ink-primary);
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page-wrap {
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1.35rem;
+      padding: 1.5rem 1rem 2.25rem;
+    }
+    .action-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+    .pill-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 0.5rem 1.5rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(18px);
+      color: var(--ink-primary);
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 250ms var(--ease-spring), background 200ms var(--ease-spring);
+    }
+    .pill-btn:active { transform: scale(0.98); }
+    .primary-cta {
+      background: var(--accent-lime);
+      border-color: var(--accent-lime);
+      color: #09090b;
+    }
+    .primary-cta:hover { background: #d6ff5c; }
+    .secondary-cta:hover { background: rgba(255, 255, 255, 0.18); }
+
+    /* iPhone-style Frosted Liquid Glass Card */
+    .qr-card-shell {
+      position: relative;
+      width: min(520px, 100%);
+      border-radius: 2.35rem;
+      padding: 8px;
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.26) 0%, rgba(255, 255, 255, 0.08) 55%, rgba(255, 255, 255, 0.16) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.55),
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.45);
+      backdrop-filter: blur(24px) saturate(165%);
+      -webkit-backdrop-filter: blur(24px) saturate(165%);
+    }
+    .qr-card-core {
+      position: relative;
+      overflow: hidden;
+      border-radius: calc(2.35rem - 8px);
+      background:
+        linear-gradient(130deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.03) 38%, rgba(255, 255, 255, 0.08) 100%),
+        rgba(20, 21, 28, 0.58);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.32),
+        inset 0 -1px 1px rgba(255, 255, 255, 0.08);
+      padding: 1.85rem 1.65rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    .glass-sheen {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse at 20% 0%, rgba(255, 255, 255, 0.22), transparent 55%),
+        radial-gradient(circle at 88% 92%, rgba(255, 92, 147, 0.18), transparent 45%);
+    }
+    .card-head {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+    .card-kicker {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: var(--ink-muted);
+      margin-bottom: 0.32rem;
+    }
+    .card-names {
+      margin: 0;
+      font-family: "Syne", sans-serif;
+      font-weight: 800;
+      font-size: clamp(1.8rem, 5vw, 2.3rem);
+      line-height: 1.05;
+      letter-spacing: 0.02em;
+    }
+    .year-pill {
+      padding: 0.38rem 0.9rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+      color: var(--accent-lime);
+      font-family: "Syne", sans-serif;
+      font-weight: 800;
+      font-size: 0.85rem;
+      letter-spacing: 0.06em;
+      white-space: nowrap;
+    }
+    .photo-frame {
+      position: relative;
+      z-index: 2;
+      border-radius: 1.4rem;
+      padding: 6px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.32);
+    }
+    .photo-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: calc(1.4rem - 6px);
+    }
+    .stats-bar {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.45rem;
+      padding: 0.9rem 0.5rem;
+      border-radius: 1.2rem;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    }
+    .stat-col {
+      text-align: center;
+      min-width: 0;
+    }
+    .stat-val {
+      display: block;
+      font-family: "Syne", sans-serif;
+      font-weight: 800;
+      font-size: clamp(0.8rem, 2.35vw, 0.98rem);
+      letter-spacing: 0.015em;
+      white-space: nowrap;
+      color: var(--ink-primary);
+    }
+    .stat-lbl {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+    .qr-dock {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      align-items: center;
+      gap: 1.15rem;
+      padding: 1rem;
+      border-radius: 1.45rem;
+      background: rgba(255, 255, 255, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.38);
+    }
+    .qr-glass-box {
+      width: 146px;
+      height: 146px;
+      padding: 4px;
+      border-radius: 0.9rem;
+      background: transparent;
+      flex-shrink: 0;
+    }
+    .qr-glass-box img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      image-rendering: crisp-edges;
+    }
+    .qr-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      min-width: 0;
+    }
+    .qr-cta-label {
+      font-family: "Syne", sans-serif;
+      font-weight: 800;
+      font-size: 1.02rem;
+      letter-spacing: 0.02em;
+      color: var(--accent-lime);
+      line-height: 1.25;
+    }
+    .qr-sub {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+    .rose-text { color: var(--rose-text); }
+    .lime-text { color: var(--accent-lime); }
+
+    @media (max-width: 480px) {
+      .qr-card-core { padding: 1.3rem 1.1rem; gap: 1rem; }
+      .qr-dock { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-wrap">
+    <article class="qr-card-shell" id="qrCardPoster" aria-label="Kartu QR WhatsApp Wrapped 2026">
+      <div class="qr-card-core">
+        <div class="glass-sheen" aria-hidden="true"></div>
+
+        <header class="card-head">
+          <div>
+            <div class="card-kicker">WHATSAPP WRAPPED</div>
+            <h1 class="card-names"><span class="lime-text">Faiz</span> × <span class="rose-text">Cuaa</span></h1>
+          </div>
+          <span class="year-pill">2026</span>
+        </header>
+
+        <div class="photo-frame">
+          <img src="memories/mem-04.jpg" alt="Foto kenangan Faiz dan Cuaa" />
+        </div>
+
+        <div class="stats-bar">
+          <div class="stat-col">
+            <span class="stat-val lime-text">190.925</span>
+            <span class="stat-lbl">Total Pesan</span>
+          </div>
+          <div class="stat-col">
+            <span class="stat-val">329 Hari</span>
+            <span class="stat-lbl">Aktif Ngobrol</span>
+          </div>
+          <div class="stat-col">
+            <span class="stat-val rose-text">43 Momen</span>
+            <span class="stat-lbl">Foto &amp; Video</span>
+          </div>
+        </div>
+
+        <div class="qr-dock">
+          <div class="qr-glass-box">
+            <img id="qrCodeImg" src="memories/qr-wrapped.png" alt="QR Code Wrapped 2026" />
+          </div>
+          <div class="qr-copy">
+            <span class="qr-cta-label">SCAN UNTUK BUKA WRAPPED</span>
+            <span class="qr-sub">Arahkan kamera HP ke QR Code ini untuk membuka cerita, statistik, lagu, dan galeri kenangan kita.</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <div class="action-bar">
+      <a href="wrapped-qr-card.png" download="Kartu-QR-Wrapped-2026-Faiz-Cuaa.png" class="pill-btn primary-cta">Unduh Kartu QR (PNG)</a>
+      <a href="index.html" class="pill-btn secondary-cta">Buka Wrapped 2026</a>
+    </div>
+  </main>
+</body>
+</html>

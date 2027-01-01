@@ -748,8 +748,10 @@
     if (e.target === memoryLightbox) closeLightbox();
   });
 
-  // Slide 9: PNG Share Card Generator (Separated Kata Juara & Emoji Juara, readable Juara Bucin)
+  // Slide 9: PNG Share Card Generator (with embedded QR Code to wrappedkami.vercel.app)
   const downloadCardBtn = document.getElementById("downloadCardBtn");
+  const qrAssetImg = new Image();
+  qrAssetImg.src = "memories/qr-wrapped.png";
 
   downloadCardBtn.addEventListener("click", () => {
     const canvas = document.createElement("canvas");
@@ -821,12 +823,23 @@
     });
 
     ctx.fillStyle = "#C8FF2E";
-    ctx.font = "800 38px 'Syne', sans-serif";
-    ctx.fillText("JUARA BUCIN 2026: FAIZ", 104, 1310);
+    ctx.font = "800 34px 'Syne', sans-serif";
+    ctx.fillText("JUARA BUCIN 2026: FAIZ", 104, 1300);
 
     ctx.fillStyle = "#FF94B8";
-    ctx.font = "700 26px 'Plus Jakarta Sans', sans-serif";
-    ctx.fillText("Peringkat 2: Cuaa (79.437 pesan · 5.587 emoji)", 104, 1360);
+    ctx.font = "700 24px 'Plus Jakarta Sans', sans-serif";
+    ctx.fillText("Peringkat 2: Cuaa (79.437 pesan · 5.587 emoji)", 104, 1348);
+
+    if (qrAssetImg.complete && qrAssetImg.naturalWidth > 0) {
+      ctx.fillStyle = "rgba(255, 255, 255, 0.36)";
+      ctx.beginPath();
+      ctx.roundRect(844, 1244, 132, 132, 18);
+      ctx.fill();
+      ctx.strokeStyle = "rgba(255, 255, 255, 0.42)";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.drawImage(qrAssetImg, 852, 1252, 116, 116);
+    }
 
     const link = document.createElement("a");
     link.download = "WhatsApp-Wrapped-2026-Faiz-Cuaa.png";
